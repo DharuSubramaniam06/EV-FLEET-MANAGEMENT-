@@ -1,0 +1,10 @@
+{
+    "model_type": "RandomForestRegressor",
+    "prediction_target": "future_soh",
+    "prediction_horizon_cycles": 20,
+    "mae_percentage_points": 1.4558229445223416,
+    "rmse_percentage_points": 2.2924368959330987,
+    "r2": 0.869617058055773,
+    "feature_count": 12,
+    "target_definition": "Future SoH relative to the first valid discharge capacity observed for each battery in the dataset"
+}

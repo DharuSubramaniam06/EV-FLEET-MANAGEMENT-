@@ -1,0 +1,39 @@
+﻿# Python environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node dependencies and builds
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+backend/data/
+*.mat
+*.zip
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

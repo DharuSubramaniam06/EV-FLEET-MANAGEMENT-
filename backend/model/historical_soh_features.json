@@ -1,0 +1,14 @@
+[
+    "cycle",
+    "charge_capacity",
+    "temperature_avg",
+    "temperature_max",
+    "temperature_min",
+    "internal_resistance",
+    "charge_time",
+    "soh_previous",
+    "soh_mean_previous_5",
+    "soh_mean_previous_20",
+    "capacity_mean_previous_5",
+    "capacity_mean_previous_20"
+]

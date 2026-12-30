@@ -1,0 +1,29 @@
+{
+  "feature_names": [
+    "cycle",
+    "charge_capacity",
+    "temperature_avg",
+    "temperature_max",
+    "temperature_min",
+    "internal_resistance",
+    "charge_time"
+  ],
+  "current_model": {
+    "model_type": "RandomForestRegressor",
+    "prediction_target": "current_soh",
+    "feature_count": 7,
+    "mae_percentage_points": 0.7556499266991666,
+    "rmse_percentage_points": 1.5966759364259995,
+    "r2": 0.8676325766226668
+  },
+  "future_model": {
+    "model_type": "RandomForestRegressor",
+    "prediction_target": "future_soh",
+    "prediction_horizon_cycles": 20,
+    "target_definition": "SoH at exactly cycle + 20 for the same battery",
+    "feature_count": 7,
+    "mae_percentage_points": 1.2243367086493142,
+    "rmse_percentage_points": 3.6030689233159365,
+    "r2": 0.3325727829236258
+  }
+}

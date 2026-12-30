@@ -1,0 +1,48 @@
+ .gitattributes                             |    3 [32m+[m
+ .gitignore                                 |   39 [32m+[m
+ backend/app/__init__.py                    |    0
+ backend/app/database.py                    |   45 [32m+[m
+ backend/app/main.py                        |  688 [32m++++++++++++++[m
+ backend/app/main_backup.py                 |  298 [32m+++++++[m
+ backend/app/models/__init__.py             |    0
+ backend/app/routes/__init__.py             |  284 [32m++++++[m
+ backend/app/routes/auth.py                 |  859 [32m++++++++++++++++++[m
+ backend/app/routes/battery_history.py      |  266 [32m++++++[m
+ backend/app/services/__init__.py           |    0
+ backend/app/utils/__init__.py              |    0
+ backend/import_battery_data.py             |  104 [32m+++[m
+ backend/inspect_battery_data.py            |   40 [32m+[m
+ backend/inspect_database.py                |    5 [32m+[m
+ backend/model/current_soh_7feature.pkl     |    3 [32m+[m
+ backend/model/future_soh_7feature.pkl      |    3 [32m+[m
+ backend/model/historical_soh_features.json |   14 [32m+[m
+ backend/model/historical_soh_metadata.json |   10 [32m+[m
+ backend/model/historical_soh_model.pkl     |  Bin [31m0[m -> [32m23428698[m bytes
+ backend/model/model_metadata.json          |   29 [32m+[m
+ backend/model/soh_features.pkl             |  Bin [31m0[m -> [32m306[m bytes
+ backend/model/soh_model.pkl                |    3 [32m+[m
+ backend/model/soh_scaler.pkl               |  Bin [31m0[m -> [32m1599[m bytes
+ backend/test_mongodb.py                    |   21 [32m+[m
+ frontend/.gitignore                        |   24 [32m+[m
+ frontend/.oxlintrc.json                    |    8 [32m+[m
+ frontend/README.md                         |   16 [32m+[m
+ frontend/index.html                        |   13 [32m+[m
+ frontend/package-lock.json                 | 1266 [32m++++++++++++++++++++++++++[m
+ frontend/package.json                      |   23 [32m+[m
+ frontend/public/favicon.svg                |    1 [32m+[m
+ frontend/public/icons.svg                  |   24 [32m+[m
+ frontend/src/App.css                       |  867 [32m++++++++++++++++++[m
+ frontend/src/App.jsx                       |  551 [32m++++++++++++[m
+ frontend/src/Auth.css                      |   99 [32m+++[m
+ frontend/src/Auth.jsx                      |  201 [32m+++++[m
+ frontend/src/Dashboard.jsx                 | 1077 [32m++++++++++++++++++++++[m
+ frontend/src/FleetPortal.css               | 1055 [32m++++++++++++++++++++++[m
+ frontend/src/FleetPortal.jsx               | 1327 [32m++++++++++++++++++++++++++++[m
+ frontend/src/api.js                        |  141 [32m+++[m
+ frontend/src/assets/hero.png               |  Bin [31m0[m -> [32m13057[m bytes
+ frontend/src/assets/react.svg              |    1 [32m+[m
+ frontend/src/assets/vite.svg               |    1 [32m+[m
+ frontend/src/index.css                     |   30 [32m+[m
+ frontend/src/main.jsx                      |   10 [32m+[m
+ frontend/vite.config.js                    |    7 [32m+[m
+ 47 files changed, 9456 insertions(+)
